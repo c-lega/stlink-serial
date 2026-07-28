@@ -122,7 +122,7 @@ This repo contains only the application sources. The HAL and the USB device
 middleware are ST's, and are not vendored here — they come from the
 **STM32Cube_FW_F1** package.
 
-**Already present on this machine**, and verified against the code:
+**This version was used**:
 
 ```
 C:/Users/clega/STM32Cube/Repository/STM32Cube_FW_F1_V1.8.7
@@ -333,7 +333,7 @@ programmer's 3.3 V. Do not power it from both at once.
 
 ### 6.3 Unlock (mass-erases stock firmware)
 
-**STM32_Programmer_CLI** is already installed on this machine, at
+**STM32_Programmer_CLI** was used at
 `%LOCALAPPDATA%\stm32cube\bundles\programmer\2.23.0\bin`:
 
 ```sh

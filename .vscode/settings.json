@@ -4,7 +4,7 @@
   "cmake.generator": "Ninja",
   "cmake.configureOnOpen": false,
 
-  // Verified present on this machine.
+  // This version was used.
   "cmake.configureArgs": [
     "-DCMAKE_COMMAND=cube-cmake"
   ],
