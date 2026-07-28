@@ -10,3 +10,4 @@ Release/
 *.lst
 .cache/
 compile_commands.json
+.claude/
